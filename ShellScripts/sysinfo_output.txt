@@ -1,0 +1,24 @@
+======================================
+        SYSTEM INFORMATION REPORT
+======================================
+Name: Aditi Bisht
+Roll Number: 2601840011
+Date: Tue Dec  8 07:40:25 UTC 2026
+--------------------------------------
+CPU Model:
+Model name:                              Intel(R) Core(TM) Ultra 5 225H
+--------------------------------------
+Number of CPU Cores:
+14
+--------------------------------------
+Memory Information:
+Total Memory: 7.5Gi
+Used Memory: 548Mi
+--------------------------------------
+Top 3 CPU-Consuming Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24580 15720 ?        Ss   07:16   0:00 /sbin/init
+root          86  0.0  0.1  34920 12168 ?        Ss   07:16   0:00 /usr/lib/systemd/systemd-udevd
+aditib1+     321  0.0  0.0   6268  5580 pts/0    Ss   07:16   0:00 -bash
+======================================
+Report generated successfully.
